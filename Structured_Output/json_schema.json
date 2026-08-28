@@ -1,0 +1,11 @@
+{
+  "title": "student",
+  "description": "Schema of the student",
+  "type":"Object",
+  "properties":{
+    "name": "string",
+    "rollno": "integer"
+  },
+  "required": ["name"]
+
+}
